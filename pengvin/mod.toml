@@ -1,0 +1,6 @@
+name = "Mandy Voice"
+version = "2.1.0"
+author = "mandy-totalReplace"
+description = "Mandy's voice in place of Lucia's: shows the rebuilt story archives in place of the game's (no game file is changed) and turns off their signature check in memory."
+library = "libmandy_voice.so"
+enabled = false

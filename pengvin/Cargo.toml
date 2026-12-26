@@ -1,0 +1,22 @@
+# Mandy Voice on PengVIn (Linux): a native PengVIn mod. Build with install-pengvin.sh, which links
+# the PengVIn source as ../.pengvin-src first.
+[package]
+name = "mandy-voice"
+version = "2.1.0"
+edition = "2021"
+description = "Mandy Voice for PengVIn: shows the rebuilt story archives in place of the game's and turns off their signature check, in memory"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "mandy_voice"
+crate-type = ["cdylib"]
+
+[dependencies]
+pengvin-mod = { path = "../.pengvin-src/crates/pengvin-mod" }
+
+[profile.release]
+panic = "abort"
+debug = 1
+
+[workspace]
