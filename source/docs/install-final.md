@@ -9,7 +9,7 @@
 |---|---|---|---|
 | `modstaging/rpf/pack/story000/story000.rpf`（源） | `8b611ea13390a5e219b052d05a7641a0`，20,393,800,384 B | — | `8b611ea13390a5e219b052d05a7641a0` |
 | 运行实例 `E:/GAME/GTA6/vodka-win64/mods/rpf/pack/story000/story000.rpf` | `b4839d466785e444e64a6f73d8ddb6d6`，19,838,419,536 B | **`8b611ea13390a5e219b052d05a7641a0`，20,393,800,384 B** | 与源一致 ✅ |
-| 游戏目录硬链接另一路径 `E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK/pack/story000/story000.rpf` | `b4839d466785e444e64a6f73d8ddb6d6` | **`8b611ea13390a5e219b052d05a7641a0`** | 与运行实例一致 ✅ |
+| 游戏目录硬链接另一路径 `<game>/pack/story000/story000.rpf` | `b4839d466785e444e64a6f73d8ddb6d6` | **`8b611ea13390a5e219b052d05a7641a0`** | 与运行实例一致 ✅ |
 | `modstaging/rpf/pack/story000_restofworld/story000_restofworld.rpf`（源） | `ea00d92d8057f9dad29070ecf4a4a5f6`，198,375,120 B | — | `ea00d92d8057f9dad29070ecf4a4a5f6` |
 | 运行实例 `E:/GAME/GTA6/vodka-win64/mods/rpf/pack/story000_restofworld/story000_restofworld.rpf` | 不存在（目录不存在） | **`ea00d92d8057f9dad29070ecf4a4a5f6`，198,375,120 B** | 与源一致 ✅（新建文件） |
 
@@ -53,7 +53,7 @@ loader 按 `redirect` 把打开重定向到 mods 里的新文件。
 
 ## verify 结果（安装后的现役归档）
 
-工具：`tools/vicerpf/vicerpf.exe --exe E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK/game_scarlett_master.exe`
+工具：`tools/vicerpf/vicerpf.exe --exe <game>/game_scarlett_master.exe`
 
 - `story000.rpf`：`442 archives, 160082 entries decoded: 0 problems, 12 notes` ✅
   （12 条 notes 是 vicerpf 写出的归档 signature 不 match，属预期——靠 loader 的

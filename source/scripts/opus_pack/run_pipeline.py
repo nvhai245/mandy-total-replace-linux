@@ -12,7 +12,7 @@ Converted WAVs are expected at:
   --story-converted  mirrored from the story source WAVs  (default work/converted/lucia_story)
 
 Usage:
-    python -P run_pipeline.py --game E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK \
+    python -P run_pipeline.py --game <game> \
         --out E:/GAME/GTA6/vodka-win64/mods/rpf \
         [--tree work/modpack] [--vofx-only] [--check-only]
 """

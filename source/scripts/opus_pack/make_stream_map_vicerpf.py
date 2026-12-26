@@ -17,7 +17,7 @@ For rows without a `wav`, a path is derived from the extractor's layout:
 
 Usage:
     python -P make_stream_map_vicerpf.py --manifest work/audio/streams_lucia_story.csv \
-        --game E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK --out work/audio/story_final.csv \
+        --game <game> --out work/audio/story_final.csv \
         [--wav-root work/audio/wav/lucia_story] [--limit N]
 """
 import argparse

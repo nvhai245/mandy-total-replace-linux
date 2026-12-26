@@ -1,6 +1,6 @@
 # GTA VI voice-replacement research (web + local build inspection)
 
-Build under study: `GTA6.Xbox.v1.0.2.1-CYBERLEEK` (Xbox Series, RAGE 9, RPF9). Game version 1.0.2.1; public release 2026-11-19. Research date: 2026-12-12.
+Build under study: GTA VI Xbox 1.0.2.1 (Xbox Series, RAGE 9, RPF9). Game version 1.0.2.1; public release 2026-11-19. Research date: 2026-12-12.
 
 Confidence tags used below:
 

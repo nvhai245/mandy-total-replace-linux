@@ -38,7 +38,7 @@
 | 项 | 路径 | 状态 |
 |---|---|---|
 | 主归档（已安装、现役） | `E:/GAME/GTA6/vodka-win64/mods/rpf/pack/story000/story000.rpf` | 20,393,800,384 B，md5 **`8b611ea13390a5e219b052d05a7641a0`**（本次实测复算一致） |
-| 游戏目录硬链接路径 | `E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK/pack/story000/story000.rpf` | 同一 inode `562949953701013`，link count **2**（本次 `stat` 实测） |
+| 游戏目录硬链接路径 | `<game>/pack/story000/story000.rpf` | 同一 inode `562949953701013`，link count **2**（本次 `stat` 实测） |
 | restofworld 重定向 | `E:/GAME/GTA6/vodka-win64/mods/rpf/pack/story000_restofworld/story000_restofworld.rpf` | 198,375,120 B，md5 **`ea00d92d8057f9dad29070ecf4a4a5f6`**（本次实测复算一致） |
 | 回滚备份（2026-12-14 已移出 redirect 表） | `E:/GAME/GTA6/vodka-win64/mods/story000.rpf.bak-stage3` | 19,838,419,536 B，md5 **`b4839d466785e444e64a6f73d8ddb6d6`**（移动前后各实算一次，两次一致）；原位置 `mods/rpf/pack/story000/story000.rpf.bak-stage3` 会被 loader 当“第 4 个重建文件”登记进 redirect 表，见 §6.2.1 |
 | loader 配置备份 | `E:/GAME/GTA6/vodka-win64/mods/mandy-voice.ini.bak-stage3` | 存在 |
@@ -274,7 +274,7 @@
 ```bat
 :: 1) 起游戏（和 #25 用的完全同一条命令）
 cd /d E:\GAME\GTA6\vodka-win64
-.\vodka.exe run "E:\GAME\GTA6\GTA6.Xbox.v1.0.2.1-CYBERLEEK\game_scarlett_master.exe" --execute --console series-x
+.\vodka.exe run "<game>\game_scarlett_master.exe" --execute --console series-x
 ```
 
 ```bat
@@ -387,13 +387,13 @@ md5sum "E:/GAME/GTA6/vodka-win64/mods/rpf/pack/story000_restofworld/story000_res
 
 **第 7 条 — 归档完整性 verify（2：0 problems）**
 ```bash
-tools/vicerpf/vicerpf.exe verify --data --exe "E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK/game_scarlett_master.exe" "E:/GAME/GTA6/vodka-win64/mods/rpf/pack/story000/story000.rpf"
+tools/vicerpf/vicerpf.exe verify --data --exe "<game>/game_scarlett_master.exe" "E:/GAME/GTA6/vodka-win64/mods/rpf/pack/story000/story000.rpf"
 # 期望：442 archives / 160082 entries decoded: 0 problems, 12 notes
 ```
 
 **第 8 条 — 与正版的 added/removed（2）**
 ```bash
-tools/vicerpf/vicerpf.exe diff --exe "E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK/game_scarlett_master.exe" "E:/GAME/story000.rpf" "E:/GAME/GTA6/vodka-win64/mods/rpf/pack/story000/story000.rpf" | tail -3
+tools/vicerpf/vicerpf.exe diff --exe "<game>/game_scarlett_master.exe" "E:/GAME/story000.rpf" "E:/GAME/GTA6/vodka-win64/mods/rpf/pack/story000/story000.rpf" | tail -3
 # 期望：0 added, 0 removed, 13506 changed；且输出里没有 conversations_story000.rpf 的条目
 ```
 

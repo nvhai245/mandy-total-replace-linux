@@ -383,13 +383,13 @@ if normalized.starts_with(&rd) {           // already pointing at a rebuilt file
 <tree>/pack/story000/story000.rpf/audio/sfx/story000.speech.scripted.ac.rpf/<bank>/<NNN_hash>.opus
 ```
 
-`GAME` 参数要传 `E:\GAME\GTA6\GTA6.Xbox.v1.0.2.1-CYBERLEEK`（真正带 `pack\` 的游戏根），
+`GAME` 参数要传 `<game>`（真正带 `pack\` 的游戏根），
 不是 `vodka-win64`——后者会报 *not in a folder named as an archive … of the game*。
 
 **② 步骤**
 
 ```bash
-GAME="E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK"
+GAME="<game>"
 EXE="$GAME/game_scarlett_master.exe"
 TREE="work_replay/fix_tree"
 # 1) 备份现有重建归档（两个文件，46 GB，硬链接注意别用 -L 复制错）
@@ -467,7 +467,7 @@ player 库 97,659 条里只有 9 条同类），而运行时采集还要改代�
 
 ```bash
 cd E:\GAME\GTA6\mandy-totalReplace
-EXE="E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK/game_scarlett_master.exe"
+EXE="<game>/game_scarlett_master.exe"
 # 1) 条目表（offset -> 条目名），后面所有分析都靠它
 tools/vicerpf/vicerpf.exe ls --json --exe "$EXE" \
     "E:/GAME/GTA6/vodka-win64/mods/rpf/pack/story000/story000.rpf" \

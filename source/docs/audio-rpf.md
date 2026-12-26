@@ -203,10 +203,10 @@ Scripts live in `tools/rpf9`; dependencies are vendored in `tools/pylibs`
 
 ```bash
 # list an archive (nested archives included, depth 1)
-python -I rpf9_cli.py list E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK/audio.rpf --depth 1
+python -I rpf9_cli.py list <game>/audio.rpf --depth 1
 
 # extract named entries (name dictionary = OpenVI-CE audio.txt)
-python -I rpf9_extract.py E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK/audio.rpf \
+python -I rpf9_extract.py <game>/audio.rpf \
     E:/GAME/GTA6/mandy-totalReplace/work/audio/lucia \
     --names E:/GAME/GTA6/_downloads/gta6-stringsdb/audio.txt --filter lucia --depth 2 \
     --manifest E:/GAME/GTA6/mandy-totalReplace/work/audio/manifest_lucia.csv

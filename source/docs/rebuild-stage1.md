@@ -6,7 +6,7 @@
 **输入（只读）**：`docs/replace-plan.csv`（38,633 行）、`work_replay/rollback_streams.tsv`（2,190 条）、
 `docs/installed-mandy-ratio.csv`、`docs/lucia-voiceprint-installed.md`、`docs/replay-fix.md`、`docs/pipeline-rebuild.md`
 **正版源**：`probe2/gen_scr_conv/<x>/`（scripted 七区）、`fix-stem/xs_ogg/story000.script.rpf/`（script 容器）
-**打包基底**：`E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK/pack/story000/story000.rpf`（18,919.4 MiB，与现役
+**打包基底**：`<game>/pack/story000/story000.rpf`（18,919.4 MiB，与现役
 `vodka-win64/mods/rpf/pack/story000/story000.rpf` 是同一个 inode 的硬链接 → 基底 = 现在跑的那份**已装**归档）
 
 ---
@@ -173,7 +173,7 @@ cp "modstaging/rpf/pack/story000/story000.rpf" \
    "vodka-win64/mods/rpf/pack/story000/story000.rpf"
 # 3) 复核
 tools/vicerpf/vicerpf.exe verify --data \
-   --exe "E:/GAME/GTA6/GTA6.Xbox.v1.0.2.1-CYBERLEEK/game_scarlett_master.exe" \
+   --exe "<game>/game_scarlett_master.exe" \
    "vodka-win64/mods/rpf/pack/story000/story000.rpf"
 # 4) 进游戏验收：第一章银行开户任务结束后那段对话 -> 应只播一遍
 ```

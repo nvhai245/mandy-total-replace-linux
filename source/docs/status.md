@@ -15,7 +15,7 @@ Updated: 2026-12-12 (build session 1)
 
 ## Verified facts
 
-- Game build is 1.0.2.1 (`GTA6.Xbox.v1.0.2.1-CYBERLEEK`), matching the model-swap mod's requirement.
+- Game build is 1.0.2.1 (Xbox), matching the model-swap mod's requirement.
 - Game audio containers are GTA-style **AWC** (`ADAT` chunk magic, parser in the game exe); archive
   wrapper is **RPF9** (magic `0x52504639`).
 - Loader (LARP/VODKA) has **no RPF/AWC parser**; the game parses archives itself, inside the loader's
